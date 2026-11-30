@@ -1,0 +1,560 @@
+
+/* Общие настройки */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-color: #080708;
+    color: #F0EAF0;
+
+    font-family: 'Tiny5', monospace;
+    font-size: 22px;
+}
+
+
+/* Шапка сайта */
+header {
+    padding: 20px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgba(88, 7, 56, 0.45);
+}
+
+/* Логотип и название */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #FF3030;
+    text-decoration: none;
+    font-size: 24px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+/* Меню */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #F0EAF0;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+nav a:hover {
+    color: #FF3030;
+}
+
+
+/* Блок обо мне */
+.about {
+    margin: 50px 7%;
+    padding: 30px;
+
+    background-color: rgba(88, 7, 56, 0.45);
+}
+
+.about h1 {
+    margin: 0 0 20px;
+
+    color: #FF3030;
+    font-size: 30px;
+}
+
+.about p {
+    margin: 0;
+
+    color: #F0EAF0;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+
+/* Карусель игр */
+.games {
+    margin: 50px 4%;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.slider-window {
+    width: 100%;
+    overflow: hidden;
+}
+
+.game-list {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+
+    transition: transform 0.5s;
+}
+
+.game-card {
+    flex: 0 0 100%;
+    min-width: 0;
+    align-self: flex-start;
+
+    background-color: #180D18;
+}
+
+.game-card > img {
+    display: block;
+
+    width: 100%;
+    height: 450px;
+
+    object-fit: cover;
+}
+
+.game-info {
+    padding: 20px;
+    background-color: rgba(88, 7, 56, 0.45);
+
+    min-height: var(--collapsed-info-height, 0px);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.game-info h2 {
+    margin: 0 0 15px;
+
+    color: #F7F11C;
+    font-size: 28px;
+}
+
+.game-info > p {
+    margin: 0;
+
+    color: #F0EAF0;
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+
+/* Кнопка раскрытия подробностей игры */
+.details-toggle {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 12px;
+    padding: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: none;
+    border: none;
+
+    color: #F7F11C;
+    cursor: pointer;
+}
+
+.details-toggle:hover {
+    color: #FF3030;
+}
+
+.details-toggle svg {
+    width: 28px;
+    height: 28px;
+
+    fill: currentColor;
+    shape-rendering: crispEdges;
+}
+
+/* Показываем только стрелку нужного направления */
+.toggle-up {
+    display: none;
+}
+
+.details-toggle.is-open .toggle-down {
+    display: none;
+}
+
+.details-toggle.is-open .toggle-up {
+    display: block;
+}
+
+
+/* Раскрывающаяся часть карточки */
+/* В закрытом состоянии блока вообще нет на странице */
+.game-details {
+    display: none;
+}
+
+/* При нажатии блок появляется */
+.game-details.is-open {
+    display: block;
+    animation: details-appear 0.3s ease;
+}
+
+@keyframes details-appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.game-details h3 {
+    margin: 22px 0 12px;
+
+    color: #F7F11C;
+    font-size: 23px;
+}
+
+.game-details p {
+    margin: 0;
+
+    color: #F0EAF0;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+
+/* Дополнительные скриншоты */
+.game-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+
+    margin-top: 15px;
+}
+
+.game-gallery img {
+    display: block;
+
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+}
+
+
+/* Пиксельные стрелки карусели */
+.arrow {
+    width: 45px;
+    height: 55px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+
+    background: none;
+    border: none;
+
+    color: #F7F11C;
+    cursor: pointer;
+}
+
+.arrow svg {
+    width: 30px;
+    height: 30px;
+
+    fill: currentColor;
+    shape-rendering: crispEdges;
+}
+
+.arrow:hover {
+    color: #FF3030;
+}
+
+
+/* Форма обратной связи */
+.feedback {
+    margin: 50px 4%;
+    padding: 30px;
+
+    background-color: #180D18;
+}
+
+.feedback-info {
+    margin-bottom: 25px;
+}
+
+.feedback-info h2 {
+    margin: 0 0 15px;
+
+    color: #F7F11C;
+    font-size: 28px;
+}
+
+.feedback-info p {
+    margin: 0;
+
+    color: #F0EAF0;
+    font-size: 22px;
+}
+
+.feedback form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.feedback label {
+    color: #F7F11C;
+    font-size: 20px;
+}
+
+.feedback input,
+.feedback textarea {
+    display: block;
+    width: 100%;
+    padding: 15px;
+
+    background-color: #080708;
+    border: none;
+    outline: none;
+
+    color: #F0EAF0;
+    font-family: 'Tiny5', monospace;
+    font-size: 20px;
+}
+
+.feedback textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.feedback input::placeholder,
+.feedback textarea::placeholder {
+    color: #8B788B;
+    font-family: 'Tiny5', monospace;
+}
+
+.send-button {
+    align-self: flex-start;
+    padding: 14px 25px;
+
+    background-color: #FF3030;
+    border: none;
+
+    color: #F0EAF0;
+    font-family: 'Tiny5', monospace;
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+.send-button:hover {
+    background-color: #F7F11C;
+    color: #080708;
+}
+
+.form-status {
+    margin: 0;
+
+    color: #F0EAF0;
+    font-size: 18px;
+}
+
+
+/* Подвал сайта */
+footer {
+    margin-top: 50px;
+    padding: 30px 7% 20px;
+
+    background-color: rgba(88, 7, 56, 0.45);
+}
+
+/* Контактные данные */
+.contact-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 60px;
+
+    text-align: center;
+}
+
+.contact-item h3 {
+    margin: 0 0 5px;
+
+    color: #F7F11C;
+    font-size: 20px;
+}
+
+.contact-item p {
+    margin: 0;
+
+    color: #F0EAF0;
+    font-size: 20px;
+}
+
+
+/* Социальные сети */
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    margin-top: 25px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #F7F11C;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.social-links svg {
+    width: 25px;
+    height: 25px;
+
+    fill: #F7F11C;
+}
+
+.social-links a:hover {
+    color: #FF3030;
+}
+
+.social-links a:hover svg {
+    fill: #FF3030;
+}
+
+
+/* Копирайт */
+.copyright {
+    margin: 25px 0 0;
+    padding-top: 15px;
+
+    color: #F0EAF0;
+    font-size: 16px;
+    text-align: center;
+}
+
+
+/* Настройки для небольших экранов */
+@media (max-width: 800px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .about {
+        margin: 30px 4%;
+        padding: 20px;
+    }
+
+    .about h1 {
+        font-size: 25px;
+    }
+
+    .games {
+        margin: 30px 2%;
+        gap: 8px;
+    }
+
+    .game-card > img {
+        height: 280px;
+    }
+
+    .game-info h2 {
+        font-size: 24px;
+    }
+
+    .game-info > p,
+    .about p {
+        font-size: 19px;
+    }
+
+    .game-details p {
+        font-size: 18px;
+    }
+
+    .game-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .game-gallery img {
+        height: 210px;
+    }
+
+    .arrow {
+        width: 35px;
+        height: 45px;
+    }
+
+    .arrow svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .feedback {
+        margin: 30px 4%;
+        padding: 20px;
+    }
+
+    .feedback-info h2 {
+        font-size: 25px;
+    }
+
+    .feedback-info p {
+        font-size: 19px;
+    }
+
+    .feedback input,
+    .feedback textarea {
+        font-size: 18px;
+    }
+
+    footer {
+        padding: 25px 4% 20px;
+    }
+
+    .contact-list {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+

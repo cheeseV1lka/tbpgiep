@@ -1,0 +1,999 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TBPGIEP</title>
+
+    <link rel="icon" href="images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Tiny5&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="home">
+
+    <!-- Шапка сайта -->
+    <header>
+        <a class="logo" href="#home">
+            <img src="images/favicon.png" alt="Логотип">
+            <span>The Best Pixel Games I Ever Played</span>
+        </a>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#games" id="aboutLink">ABOUT</a>
+            <a href="#contacts">CONTACT</a>
+        </nav>
+    </header>
+
+
+    <!-- Блок обо мне -->
+    <section class="about" id="about">
+        <h1>HELLO, PLAYER!</h1>
+
+        <p>
+            Привет всем! Меня зовут Виолетта, aka cheeseVilka,
+            и я автор этого сайта. С самого детства я являюсь
+            большой любительницей компьютерных игр, особенно пиксельных.
+            Именно поэтому я создала TBPGIEP - The Best Pixel Games I Ever Played.
+            Листайте дальше! Надеюсь, одна из представленных здесь игр
+            заинтересует вас
+        </p>
+    </section>
+
+
+    <!-- Карусель игр -->
+    <section class="games" id="games">
+
+        <!-- Стрелка назад -->
+        <button class="arrow" id="prev" aria-label="Предыдущая игра">
+            <svg viewBox="0 0 7 7" aria-hidden="true">
+                <rect x="3" y="0" width="1" height="1"/>
+                <rect x="2" y="1" width="1" height="1"/>
+                <rect x="1" y="2" width="1" height="1"/>
+                <rect x="0" y="3" width="1" height="1"/>
+                <rect x="1" y="4" width="1" height="1"/>
+                <rect x="2" y="5" width="1" height="1"/>
+                <rect x="3" y="6" width="1" height="1"/>
+            </svg>
+        </button>
+
+        <!-- Окно карусели -->
+        <div class="slider-window">
+            <div class="game-list" id="gameList">
+
+                <!-- Hotline Miami -->
+                <div class="game-card">
+                    <img src="images/hotline.jpg" alt="Hotline Miami">
+
+                    <div class="game-info">
+                        <h2>HOTLINE MIAMI</h2>
+
+                        <p>
+                            Hotline Miami — это адреналиновый боевик, полный первобытной жестокости, смертельно опасных перестрелок и крышесносящих драк.
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-hotline" aria-label="Показать подробности: HOTLINE MIAMI">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-hotline" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Быстрые бои с видом сверху, где одна ошибка может стать последней. Используйте огнестрельное оружие и оружие ближнего боя, подбирайте предметы на уровнях, выбирайте маски с разными особенностями и проходите комнаты, продумывая последовательность действий.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/hotline-2.jpg" alt="HOTLINE MIAMI - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/hotline-3.jpg" alt="HOTLINE MIAMI - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Stardew Valley -->
+                <div class="game-card">
+                    <img src="images/stardew.jpg" alt="Stardew Valley">
+
+                    <div class="game-info">
+                        <h2>STARDEW VALLEY</h2>
+
+                        <p>
+                            Вам досталась старая дедушкина ферма в долине Стардью.
+                            С горстью монет в кармане и старыми инструментами в руках вы начинаете новую жизнь.
+                            Сможете ли вы превратить пустырь в цветущий сад?
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-stardew" aria-label="Показать подробности: STARDEW VALLEY">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-stardew" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Развивайте ферму: сажайте и собирайте урожай, ухаживайте за животными, ловите рыбу и добывайте ресурсы в шахтах. Знакомьтесь с жителями долины, улучшайте инструменты и дом, участвуйте в сезонных событиях и самостоятельно выбирайте темп игры.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/stardew-2.jpg" alt="STARDEW VALLEY - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/stardew-3.jpg" alt="STARDEW VALLEY - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Terraria -->
+                <div class="game-card">
+                    <img src="images/terraria.jpg" alt="Terraria">
+
+                    <div class="game-info">
+                        <h2>TERRARIA</h2>
+
+                        <p>
+                            Копайте, сражайтесь, исследуйте, стройте!
+                            Нет ничего невозможного в этой насыщенной событиями приключенческой игре
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-terraria" aria-label="Показать подробности: TERRARIA">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-terraria" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Исследуйте процедурно создаваемый мир, добывайте руды и материалы, создавайте оружие, броню и инструменты. Стройте убежища, находите сокровища, сражайтесь с обычными противниками и боссами, открывайте новые биомы и постепенно становитесь сильнее.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/terraria-2.jpg" alt="TERRARIA - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/terraria-3.jpg" alt="TERRARIA - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Keep Driving -->
+                <div class="game-card">
+                    <img src="images/keepdriving.jpg" alt="Keep Driving">
+
+                    <div class="game-info">
+                        <h2>KEEP DRIVING</h2>
+
+                        <p>
+                            Атмосферная RPG о жизни на колёсах.
+                            Подбирайте попутчиков, работайте на престранных работёнках, прокачивайте и ремонтируйте машину, прокладывая свой путь дорогами страны.
+                            Используйте улучшения, навыки и предметы, чтобы преодолевать препятствия.
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-keepdriving" aria-label="Показать подробности: KEEP DRIVING">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-keepdriving" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Планируйте поездку по карте, следите за состоянием автомобиля и запасами, подбирайте попутчиков и принимайте решения в дорожных событиях. Деньги можно тратить на ремонт, топливо и улучшения, а навыки и предметы помогают справляться с неожиданностями в пути.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/keepdriving-2.jpg" alt="KEEP DRIVING - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/keepdriving-3.jpg" alt="KEEP DRIVING - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Rain World -->
+                <div class="game-card">
+                    <img src="images/rainworld.jpg" alt="Rain World">
+
+                    <div class="game-info">
+                        <h2>RAIN WORLD</h2>
+
+                        <p>
+                            Вы кочевой слизнекот.
+                            Вы и хищник, и жертва в своей поломанной экосистеме.
+                            Хватайте копьё и отправляйтесь покорять индустриальные руины — ведь без охоты нет еды.
+                            И держите ухо востро: существа крупнее вас придерживаются того же плана, а слизнекоты выглядят очень вкусно.
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-rainworld" aria-label="Показать подробности: RAIN WORLD">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-rainworld" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Исследуйте опасные области, ищите пищу и укрытие до начала дождя. Изучайте поведение существ, прячьтесь, передвигайтесь по платформам и используйте найденные предметы, чтобы выжить. Мир живёт по собственным правилам, а многие встречи требуют осторожности.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/rainworld-2.jpg" alt="RAIN WORLD - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/rainworld-3.jpg" alt="RAIN WORLD - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Undertale -->
+                <div class="game-card">
+                    <img src="images/undertale.jpg" alt="Undertale">
+
+                    <div class="game-info">
+                        <h2>UNDERTALE</h2>
+
+                        <p>
+                            Добро пожаловать в UNDERTALE.
+                            В этой ролевой игре вы управляете человеком, который попадает под землю — в мир монстров.
+                            Теперь вам предстоит найти выход... или остаться здесь навсегда.
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-undertale" aria-label="Показать подробности: UNDERTALE">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-undertale" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Исследуйте подземный мир, общайтесь с его обитателями и проходите сражения разными способами. В бою можно атаковать, уклоняться от ударов в мини-игре, использовать предметы или пытаться договориться с противником. Решения игрока влияют на развитие истории.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/undertale-2.jpg" alt="UNDERTALE - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/undertale-3.jpg" alt="UNDERTALE - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Gravity Circuit -->
+                <div class="game-card">
+                    <img src="images/gravity.jpg" alt="Gravity Circuit">
+
+                    <div class="game-info">
+                        <h2>GRAVITY CIRCUIT</h2>
+
+                        <p>
+                            Gravity Circuit — это яркий и динамичный 2D-платформер в духе классических консольных игр.
+                            Одинокий оперативник Кай использует таинственную энергию гравитационного замыкания в футуристическом мире, населенном разумными роботами.
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-gravity" aria-label="Показать подробности: GRAVITY CIRCUIT">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-gravity" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Бегайте, прыгайте и сражайтесь в динамичных уровнях, используя удары и способности Гравитационного контура. Захватывайте врагов, выполняйте комбинации, находите улучшения и открывайте новые приёмы, чтобы справляться с более сильными противниками и боссами.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/gravity-2.jpg" alt="GRAVITY CIRCUIT - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/gravity-3.jpg" alt="GRAVITY CIRCUIT - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Beholder: Conductor -->
+                <div class="game-card">
+                    <img src="images/beholder.jpg" alt="Beholder: Conductor">
+
+                    <div class="game-info">
+                        <h2>BEHOLDER: CONDUCTOR</h2>
+
+                        <p>
+                            Станьте кондуктором поезда: контролируйте пассажиров, сообщайте об инцидентах и выполняйте важные поручения от Министерства, секретность которых зависит только от вашей лояльности.
+                            И помните: успех вашей миссии важен для вас самих!
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-beholder" aria-label="Показать подробности: BEHOLDER: CONDUCTOR">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-beholder" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Работайте на пассажирском поезде: проверяйте билеты и документы, следите за порядком, выполняйте распоряжения начальства и наблюдайте за пассажирами. Собирайте сведения, принимайте решения и балансируйте между правилами Министерства и личными интересами.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/beholder-2.jpg" alt="BEHOLDER: CONDUCTOR - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/beholder-3.jpg" alt="BEHOLDER: CONDUCTOR - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Cast n Chill -->
+                <div class="game-card">
+                    <img src="images/castnchill.jpg" alt="Cast n Chill">
+
+                    <div class="game-info">
+                        <h2>CAST N CHILL</h2>
+
+                        <p>
+                            Cast n Chill - расслабляющий симулятор рыбалки, где вы исследуете безмятежные озера, реки и океаны.
+                            Ловите редких рыб, улучшайте снаряжение и выуживайте настоящих легенд - все это бок о бок со своим песелем.
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-castnchill" aria-label="Показать подробности: CAST N CHILL">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-castnchill" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Выбирайте место для рыбалки, забрасывайте удочку и выуживайте рыбу разных видов и редкости. Пополняйте коллекцию, улучшайте снасти и открывайте новые водоёмы. Игра предлагает спокойный темп и возможность рыбачить, наслаждаясь окружающими пейзажами.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/castnchill-2.jpg" alt="CAST N CHILL - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/castnchill-3.jpg" alt="CAST N CHILL - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Beat Cop -->
+                <div class="game-card">
+                    <img src="images/beatcop.jpg" alt="Beat Cop">
+
+                    <div class="game-info">
+                        <h2>BEAT COP</h2>
+
+                        <p>
+                            Нью-Йорк - не город, а настоящий зверь.
+                            Исследуйте его темнейшие уголки и раскрывайте его секреты, играя за Джека Келли, бывшего детектива, на которого повесили убийство.
+                            Вы растоптаны и забыты прежними друзьями и у вас есть последний шанс разобраться в творящемся бардаке и раскрыть всю правду
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-beatcop" aria-label="Показать подробности: BEAT COP">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-beatcop" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Патрулируйте район Бруклина, выписывайте штрафы, реагируйте на вызовы и общайтесь с местными жителями. Выполняйте ежедневные задания, следите за временем и принимайте решения в ситуациях, где приходится выбирать между правилами, интересами разных групп и собственным выживанием.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/beatcop-2.jpg" alt="BEAT COP - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/beatcop-3.jpg" alt="BEAT COP - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Papers, Please -->
+                <div class="game-card">
+                    <img src="images/papersplease.jpg" alt="Papers, Please">
+
+                    <div class="game-info">
+                        <h2>PAPERS, PLEASE</h2>
+
+                        <p>
+                            Поздравляем!Подведены итоги октябрьской лотереи рабочих мест!
+                            Вы - победитель!Немедленно обратитесь в Министерство въезда на пропускном пункте Грештин, чтобы вступить в должность.
+                            Вашей семье будет предоставлена квартира в Восточном Грештине, в жилом доме 8 класса.Слава Арстотцке!
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-papersplease" aria-label="Показать подробности: PAPERS, PLEASE">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-papersplease" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Проверяйте документы людей, въезжающих в Арстотцку: сверяйте даты, фотографии, разрешения и данные в бумагах. С каждым днём правила меняются, появляются новые типы документов и дополнительные проверки. За ошибки штрафуют, а заработок влияет на благополучие семьи.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/papersplease-2.jpg" alt="PAPERS, PLEASE - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/papersplease-3.jpg" alt="PAPERS, PLEASE - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Yes, Your Grace -->
+                <div class="game-card">
+                    <img src="images/yesyourgrace.jpg" alt="Yes, Your Grace">
+
+                    <div class="game-info">
+                        <h2>YES, YOUR GRACE</h2>
+
+                        <p>
+                            Трудные времена сейчас, Ваша Милость.
+                            С нашими ресурсами сложно удовлетворять даже заурядные запросы населения, а о войне и говорить нечего.
+                            Необходимо тщательно расставлять приоритеты. Трон ждёт.
+                        </p>
+
+                        <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-yesyourgrace" aria-label="Показать подробности: YES, YOUR GRACE">
+                            <svg class="toggle-icon toggle-down" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="0" width="1" height="1"/>
+                                <rect x="6" y="0" width="1" height="1"/>
+                                <rect x="1" y="1" width="1" height="1"/>
+                                <rect x="5" y="1" width="1" height="1"/>
+                                <rect x="2" y="2" width="1" height="1"/>
+                                <rect x="4" y="2" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+
+                            <svg class="toggle-icon toggle-up" viewBox="0 0 7 7" aria-hidden="true">
+                                <rect x="0" y="6" width="1" height="1"/>
+                                <rect x="6" y="6" width="1" height="1"/>
+                                <rect x="1" y="5" width="1" height="1"/>
+                                <rect x="5" y="5" width="1" height="1"/>
+                                <rect x="2" y="4" width="1" height="1"/>
+                                <rect x="4" y="4" width="1" height="1"/>
+                                <rect x="3" y="3" width="1" height="1"/>
+                            </svg>
+                        </button>
+
+                        <div class="game-details" id="details-yesyourgrace" aria-hidden="true">
+                            <div class="game-details-inner">
+                                <h3>GAMEPLAY &amp; FEATURES</h3>
+                                <p>Принимайте просителей в тронном зале, решайте, кому помочь, и распределяйте ограниченные запасы золота и ресурсов. Отправляйте людей на задания, укрепляйте связи с союзниками, учитывайте последствия решений и готовьте королевство к надвигающейся войне.</p>
+
+                                <h3>SCREENSHOTS</h3>
+                                <div class="game-gallery">
+                                    <img src="images/yesyourgrace-2.jpg" alt="YES, YOUR GRACE - скриншот 2" onerror="this.hidden = true">
+                                    <img src="images/yesyourgrace-3.jpg" alt="YES, YOUR GRACE - скриншот 3" onerror="this.hidden = true">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Стрелка вперёд -->
+        <button class="arrow" id="next" aria-label="Следующая игра">
+            <svg viewBox="0 0 7 7" aria-hidden="true">
+                <rect x="3" y="0" width="1" height="1"/>
+                <rect x="4" y="1" width="1" height="1"/>
+                <rect x="5" y="2" width="1" height="1"/>
+                <rect x="6" y="3" width="1" height="1"/>
+                <rect x="5" y="4" width="1" height="1"/>
+                <rect x="4" y="5" width="1" height="1"/>
+                <rect x="3" y="6" width="1" height="1"/>
+            </svg>
+        </button>
+
+    </section>
+
+
+    <!-- Форма обратной связи -->
+    <section class="feedback" id="feedback">
+
+        <div class="feedback-info">
+            <h2>LEAVE A MESSAGE</h2>
+            <p>Есть что сказать? Оставь сообщение!</p>
+        </div>
+
+        <form id="feedbackForm">
+
+            <div class="form-field">
+                <label for="name">NAME</label>
+                <input type="text" id="name" placeholder="Your name" required>
+            </div>
+
+            <div class="form-field">
+                <label for="email">EMAIL</label>
+                <input type="text" id="email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="form-field">
+                <label for="message">MESSAGE</label>
+                <textarea id="message" placeholder="Write your message..." rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="send-button">
+                SEND MESSAGE
+            </button>
+
+            <p id="formStatus" class="form-status"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- Подвал сайта -->
+    <footer id="contacts">
+
+        <div class="contact-list">
+
+            <div class="contact-item">
+                <h3>NAME</h3>
+                <p>cheeseVilka</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>EMAIL</h3>
+                <p>cheeseVilka@gmail.com</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>PHONE</h3>
+                <p>+76767676767</p>
+            </div>
+
+        </div>
+
+        <!-- Социальные сети -->
+        <div class="social-links">
+
+            <!-- Telegram -->
+            <a href="https://t.me/cheeseVilka" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 2L2 10.2c-1.1.4-1.1 1.1-.2 1.4l5.1 1.6 2 6.2c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.5-2.4 5.2 3.8c1 .5 1.7.2 1.9-.9L23.5 3.4C23.8 2 22.9 1.5 22 2ZM8 12.8l11.5-7.2c.6-.4 1.1-.2.7.2l-9.5 8.6-.4 4.1-2.3-5.7Z"/>
+                </svg>
+                TELEGRAM
+            </a>
+
+            <!-- Steam -->
+            <a href="https://steamcommunity.com/id/cheeseVilka/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="15.5" cy="7.5" r="5"/>
+                    <circle cx="15.5" cy="7.5" r="2.1" fill="#580738"/>
+                    <circle cx="6.5" cy="16.5" r="3.5"/>
+                    <path d="M9.2 14.3l3.2-2.1 1.2 1.8-3.4 2.2z"/>
+                </svg>
+                STEAM
+            </a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 TBPGIEP. ALL RIGHTS RESERVED.
+        </p>
+
+    </footer>
+
+
+    <!-- Управление сайтом -->
+    <script>
+
+        // Получаем карточки игр
+        const gameList = document.getElementById('gameList');
+        const cards = document.querySelectorAll('.game-card');
+
+        // Получаем кнопки карусели
+        const next = document.getElementById('next');
+        const prev = document.getElementById('prev');
+
+        // Индекс текущей игры
+        let currentIndex = 0;
+
+        // Перемещение карусели
+        function updateSlider() {
+
+            const cardWidth = cards[0].offsetWidth + 20;
+
+            gameList.style.transform =
+                `translateX(-${currentIndex * cardWidth}px)`;
+        }
+
+        // Следующая игра
+        next.onclick = function() {
+
+            currentIndex++;
+
+            if (currentIndex >= cards.length) {
+                currentIndex = 0;
+            }
+
+            updateSlider();
+        };
+
+        // Предыдущая игра
+        prev.onclick = function() {
+
+            currentIndex--;
+
+            if (currentIndex < 0) {
+                currentIndex = cards.length - 1;
+            }
+
+            updateSlider();
+        };
+
+// Обновление карусели при изменении размера окна
+window.addEventListener('resize', function() {
+    updateSlider();
+    updateCardHeights();
+});
+
+
+// Выравнивание закрытых блоков по высоте самого высокого
+function updateCardHeights() {
+
+    const infoBlocks = document.querySelectorAll('.game-info');
+    let maxHeight = 0;
+
+    // Временно скрываем подробности, чтобы измерить закрытые карточки
+    infoBlocks.forEach(function(info) {
+
+        const details = info.querySelector('.game-details');
+        const oldDisplay = details ? details.style.display : '';
+        const oldMinHeight = info.style.minHeight;
+
+        info.style.minHeight = '0px';
+
+        if (details) {
+            details.style.display = 'none';
+        }
+
+        const height = info.offsetHeight;
+
+        if (height > maxHeight) {
+            maxHeight = height;
+        }
+
+        if (details) {
+            details.style.display = oldDisplay;
+        }
+
+        info.style.minHeight = oldMinHeight;
+
+    });
+
+    // Устанавливаем одинаковую высоту всем закрытым блокам
+    infoBlocks.forEach(function(info) {
+        info.style.minHeight = maxHeight + 'px';
+    });
+
+}
+
+
+        // ABOUT прокручивает к центру текущей карточки
+        const aboutLink = document.getElementById('aboutLink');
+
+        aboutLink.addEventListener('click', function(event) {
+
+            event.preventDefault();
+
+            const currentCard = cards[currentIndex];
+            const cardRect = currentCard.getBoundingClientRect();
+
+            const image = currentCard.querySelector(':scope > img');
+            const info = currentCard.querySelector('.game-info');
+            const details = currentCard.querySelector('.game-details.is-open');
+
+            // Учитываем высоту карточки без раскрытой части
+            const detailsHeight = details ? details.offsetHeight : 0;
+
+            const collapsedHeight =
+                image.offsetHeight + info.offsetHeight - detailsHeight;
+
+            // Размещаем карточку по центру экрана
+            const targetTop = window.scrollY + cardRect.top
+                - (window.innerHeight - collapsedHeight) / 2;
+
+            window.scrollTo({
+                top: Math.max(0, targetTop),
+                behavior: 'smooth'
+            });
+
+        });
+
+
+        // Пересчитываем высоту после загрузки страницы
+        window.addEventListener('load', updateCardHeights);
+
+        updateCardHeights();
+
+        // Раскрытие подробностей каждой игры независимо друг от друга
+        const detailButtons = document.querySelectorAll('.details-toggle');
+
+        detailButtons.forEach(function(button) {
+
+            button.onclick = function() {
+
+                const details = document.getElementById(
+                    button.getAttribute('aria-controls')
+                );
+
+                const isOpen =
+                    button.getAttribute('aria-expanded') === 'true';
+
+                button.setAttribute('aria-expanded', String(!isOpen));
+                details.setAttribute('aria-hidden', String(isOpen));
+
+                button.classList.toggle('is-open', !isOpen);
+                details.classList.toggle('is-open', !isOpen);
+            };
+
+        });
+        
+                // Выравнивание закрытых карточек по высоте самой высокой
+        function updateCardHeights() {
+
+            const gameInfoBlocks = document.querySelectorAll('.game-info');
+
+            // Сбрасываем старую высоту перед измерением
+            gameInfoBlocks.forEach(function(info) {
+                info.style.minHeight = '0px';
+            });
+
+            let maxHeight = 0;
+
+            // Находим высоту самой высокой закрытой карточки
+            gameInfoBlocks.forEach(function(info) {
+
+                const height = info.offsetHeight;
+
+                if (height > maxHeight) {
+                    maxHeight = height;
+                }
+
+            });
+
+            // Устанавливаем одинаковую минимальную высоту всем карточкам
+            gameInfoBlocks.forEach(function(info) {
+                info.style.minHeight = maxHeight + 'px';
+            });
+
+        }
+
+        // Пересчитываем высоту после загрузки страницы
+        window.addEventListener('load', updateCardHeights);
+
+        // Пересчитываем при изменении размера окна
+        window.addEventListener('resize', updateCardHeights);
+
+        // Проверка формы обратной связи
+        const feedbackForm = document.getElementById('feedbackForm');
+        const emailInput = document.getElementById('email');
+        const formStatus = document.getElementById('formStatus');
+
+        feedbackForm.onsubmit = function(event) {
+
+            event.preventDefault();
+
+            const email = emailInput.value.trim();
+
+            if (!email.includes('@')) {
+
+                formStatus.textContent =
+                    'PLEASE ENTER A VALID EMAIL ADDRESS';
+
+                return;
+            }
+
+            formStatus.textContent =
+                'THANK YOU FOR YOUR MESSAGE!';
+
+        };
+
+    </script>
+
+</body>
+</html>
